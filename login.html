@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login page</title>
+    <style>
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+background-image: linear-gradient(45deg, rgb(41, 249, 249),rgb(91, 91, 243) );
+width: 100%;
+height: 100vh;
+
+}
+.navbar{
+width: 100%;
+height: 10vh;
+display: flex;
+justify-content: space-between;
+padding: 0%;
+/* background-color: rgb(190, 230, 205);*/
+text-align: justify;
+}
+
+.navlinks{
+    list-style: none;
+    gap: 20px;
+    display: flex;
+    align-items: center;
+
+}
+.navlinks a{
+    text-decoration: none;
+    color: rgb(17, 17, 15);
+    font-size: 20px;
+    align-items: center;
+}
+.nav{
+    width: 70px;
+    height: 30px;
+    border-radius: 20px;
+    font-family: cursive;
+
+
+}
+ .conatiner{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+ }
+
+form{
+    width: 100%;
+    font-size: 20px;
+    border: 1px solid;
+    margin: 10px;
+    padding: 20px;
+}
+.about-section {
+      display: flex;
+      flex-wrap: wrap;
+      max-width: 1200px;
+      margin: 40px auto;
+      background: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .about-text {
+      flex: 1 1 500px;
+      padding: 40px;
+      border-right: 1px solid #ddd;
+    }
+
+    .about-text h2 {
+      font-size: 2em;
+      text-transform: uppercase;
+      border-bottom: 3px solid #000;
+      display: inline-block;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+
+    .about-text p {
+      line-height: 1.8;
+      font-size: 1.1em;
+      text-align: justify;
+    }
+
+    .about-image {
+      flex: 1 1 400px;
+      background-color: #eaeaea;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 300px;
+    }
+
+    .about-image::after {
+      content: "Your Image Here";
+      font-size: 1.2em;
+      color: #555;
+      font-style: italic;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .about-section {
+        flex-direction: column;
+      }
+      .about-text {
+        border-right: none;
+        border-bottom: 1px solid #ddd;
+      }
+    }
+
+    .services-section {
+      max-width: 1200px;
+      margin: 40px auto;
+      background: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 40px;
+    }
+
+    .services-header {
+      text-align: center;
+      margin-bottom: 30px;
+      border-bottom: 3px solid #000;
+      display: inline-block;
+      padding-bottom: 8px;
+      font-size: 2em;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+    }
+
+    .services-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .service-box {
+      flex: 1 1 350px;
+      background-color: #fafafa;
+      border: 1px solid #ddd;
+      padding: 25px;
+      transition: all 0.3s ease;
+    }
+
+    .service-box:hover {
+      background-color: #f0f0f0;
+      transform: translateY(-3px);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .service-title {
+      font-size: 1.4em;
+      margin-bottom: 10px;
+      font-weight: bold;
+      border-left: 4px solid #000;
+      padding-left: 10px;
+    }
+
+    .service-desc {
+      font-size: 1.05em;
+      line-height: 1.7;
+      text-align: justify;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .services-container {
+        flex-direction: column;
+      }
+      .service-box {
+        margin-bottom: 15px;
+      }
+    }
+  
+
+
+
+    </style>
+</head>
+<body>
+    <h1>Login page</h1>
+      <nav class="navbar">
+
+<ul class="navlinks">
+<li><a href="index.html">Home</a></li>
+<li><a href="contact.html">Contact us</a></li>
+<li><a href="#About">About us</a></li>
+<li><a href="#services">Sevices</a></li>
+<a href="signup.html"><button class="nav">Signup</button></a> 
+<a href="login.html"><button class="nav">Login</button></a>
+
+</ul>
+</nav>
+<div class="conatiner">
+    <div class="form">
+    <form>
+
+        <h1>Login</h1>
+        <br>
+        <label for="">Enter your name</label>
+        <br>
+        <input type="text" id="fname">
+        <br>
+        <label for="">password</label>
+        <br>
+        <input type="password" name="name" id="pass">
+        <br>
+        <label for=""> confirm password</label>
+        <br>
+        <input type="password" name="name" id="pass">
+        <br>
+        <br>
+        <input type="submit" value ="submit" id ="submit">
+
+        <input type="checkbox" name="" id="">
+        <br>
+
+        </form>
+        </div>
+
+        </div>
+
+        <section class="services-section" id="services">
+    <h2 class="services-header">Services</h2>
+
+    <div class="services-container">
+<section class="about-section" id="About">
+    <div class="about-text">
+      <h2>About us</h2>
+      <p>
+        Hello! I'm <strong>[Your Name]</strong>, a passionate writer and creative thinker with an eye for detail and storytelling. 
+        My journey began with a love for words and evolved into a career dedicated to crafting engaging, 
+        thoughtful narratives that inspire and inform readers.
+      </p>
+      <p>
+        Whether I’m working on an article, blog, or personal essay, I strive to bring a clear voice 
+        and honest perspective to every piece I create. I believe that stories shape the way we see the world — 
+        and my mission is to tell stories that make people stop, think, and feel.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <!-- You can replace this background with an actual image -->
+      <!-- Example: <img src="your-image.jpg" alt="Your Name" style="width:100%; height:100%; object-fit:cover;"> -->
+    </div>
+  </section>
+      <div class="service-box">
+        <h3 class="service-title">Content Writing</h3>
+        <p class="service-desc">
+          Engaging, well-researched, and SEO-friendly articles that bring your ideas to life. 
+          I create content that informs, entertains, and connects with your readers on a deeper level.
+        </p>
+      </div>
+
+      <div class="service-box">
+        <h3 class="service-title">Editing & Proofreading</h3>
+        <p class="service-desc">
+          Sharp, polished writing free from errors and inconsistencies. 
+          I ensure your message remains clear, consistent, and professional — ready for publication.
+        </p>
+      </div>
+
+      <div class="service-box">
+        <h3 class="service-title">Brand Storytelling</h3>
+        <p class="service-desc">
+          Every brand has a story worth telling. I help businesses craft authentic narratives 
+          that define their voice and connect emotionally with their audience.
+        </p>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>
